@@ -1,0 +1,6 @@
+**/bin/
+**/obj/
+**/.vs/
+Portal.UnitTests/
+*.md
+**/App_Data

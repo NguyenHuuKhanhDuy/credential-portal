@@ -1,0 +1,83 @@
+{
+  "maintenanceBanner": {
+    "title": "System maintenance {{window}}.",
+    "detail": "Details",
+    "hide": "Hide maintenance notice"
+  },
+  "brand": {
+    "name": "[Company name]",
+    "admin": "Admin site",
+    "staff": "Staff portal"
+  },
+  "language": "Language",
+  "theme": {
+    "toggle": "Toggle light/dark theme",
+    "toDark": "Switch to dark theme",
+    "toLight": "Switch to light theme"
+  },
+  "notifications": "Notifications",
+  "quickSearch": "Quick search",
+  "searchPlaceholder": "Quick search…",
+  "mainNav": "Main navigation",
+  "collapse": "Collapse",
+  "expandNav": "Expand navigation",
+  "goStaffSite": "Go to staff site",
+  "goAdminSite": "Go to admin site",
+  "skipToContent": "Skip to main content",
+  "account": "My account",
+  "signOut": "Sign out",
+  "loading": "Loading…",
+  "section": {
+    "admin": "Administration",
+    "system": "System",
+    "business": "Business"
+  },
+  "nav": {
+    "admin.dashboard": "Dashboard",
+    "admin.users": "Users",
+    "admin.roles": "Roles & permissions",
+    "admin.departments": "Departments",
+    "admin.audit": "Activity log",
+    "admin.settings": "General settings",
+    "admin.notifications": "Notifications",
+    "admin.account": "My account",
+    "credentials.requests": "Request links",
+    "credentials.shares": "Share links",
+    "credentials.templates": "Field templates",
+    "credentials.settings": "Settings"
+  },
+  "staffNav": {
+    "home": "Home",
+    "settings": "Personal settings"
+  },
+  "copy": "Copy incident code",
+  "copied": "Copied",
+  "languageCurrent": "Language: {{name}}",
+  "languagePick": "Choose language",
+  "dialog": {
+    "moreBelow": "More content below",
+    "alertsBelow": "{{count}} warning(s) below"
+  },
+  "feedback": {
+    "saveFailed": "Could not save",
+    "inputKept": "What you entered is still in the form.",
+    "retry": "Try again"
+  },
+  "unsaved": {
+    "pendingWork": "Unsaved changes",
+    "region": "Unsaved changes",
+    "count": "{{count}} unsaved changes",
+    "list": "Changes",
+    "jump": "Pick one to jump to it",
+    "leaveTitle": "Leave without saving?",
+    "leaveDesc": "You have {{count}} unsaved changes. If you leave, they are lost.",
+    "discardAndLeave": "Discard changes and leave",
+    "stay": "Stay",
+    "saveAndLeave": "Save and leave",
+    "on": "On",
+    "off": "Off",
+    "empty": "(empty)",
+    "changed": "Changed",
+    "unchanged": "Unchanged"
+  }
+}

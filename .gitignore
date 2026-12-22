@@ -1,0 +1,21 @@
+bin/
+obj/
+node_modules/
+dist/
+.vs/
+.idea/
+*.user
+playwright-report/
+test-results/
+frontend/.env
+
+# Local-only files and secrets: never committed
+*.local.txt
+*.local.*
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# Uploaded files of the local storage provider
+App_Data/

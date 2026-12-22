@@ -1,0 +1,4 @@
+dist
+src/shared/api/generated
+playwright-report
+test-results

@@ -1,0 +1,11 @@
+/* Parts that legitimately differ from the static design (sample data, clock, placeholder menus). Applied to BOTH sides. */
+.ui-preview-line,
+.ui-alert__title,
+.ui-setting__control .ui-muted,
+.ui-device,
+.ui-option--card,
+.ui-topnav,
+.ui-header .ui-btn--pill,
+.ui-settings-layout__nav {
+  visibility: hidden !important;
+}

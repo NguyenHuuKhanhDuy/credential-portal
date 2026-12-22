@@ -1,0 +1,12 @@
+/* Collapsed rail: only data is hidden; the foot buttons (staff site, expand) are compared on purpose. */
+.ui-table tbody,
+.ui-sidebar .ui-nav,
+.ui-user-chip,
+.ui-panel__top .ui-breadcrumb,
+.ui-pager,
+.ui-pagerbar,
+.ui-tabs__count,
+.ui-role-list,
+.ui-role-list * {
+  visibility: hidden !important;
+}

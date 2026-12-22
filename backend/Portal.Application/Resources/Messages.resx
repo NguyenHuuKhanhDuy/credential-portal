@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="EXH_ERR_001" xml:space="preserve"><value>A system error occurred. Please try again later.</value></data>
+  <data name="VALIDATION_FAILED" xml:space="preserve"><value>The submitted data is invalid.</value></data>
+  <data name="UNAUTHORIZED" xml:space="preserve"><value>You need to sign in to continue.</value></data>
+  <data name="FORBIDDEN" xml:space="preserve"><value>You do not have permission to perform this action.</value></data>
+  <data name="NOT_FOUND" xml:space="preserve"><value>The requested resource was not found.</value></data>
+  <data name="RATE_LIMITED" xml:space="preserve"><value>Too many requests. Please try again in a few minutes.</value></data>
+  <data name="MAINTENANCE" xml:space="preserve"><value>The system is under maintenance.</value></data>
+  <data name="FIELD_REQUIRED" xml:space="preserve"><value>This field is required.</value></data>
+  <data name="FIELD_EMAIL_INVALID" xml:space="preserve"><value>The email address is invalid.</value></data>
+  <data name="FIELD_TOO_LONG" xml:space="preserve"><value>The value is too long.</value></data>
+  <data name="FIELD_PASSWORD_WEAK" xml:space="preserve"><value>Password must be at least 10 characters with upper case, lower case and a digit.</value></data>
+  <data name="FIELD_INVALID" xml:space="preserve"><value>The value is invalid.</value></data>
+  <data name="AUTH_INVALID_CREDENTIALS" xml:space="preserve"><value>Incorrect email or password.</value></data>
+  <data name="AUTH_ACCOUNT_LOCKED" xml:space="preserve"><value>This account has been locked. Please contact an administrator.</value></data>
+  <data name="AUTH_TEMP_LOCKED" xml:space="preserve"><value>Account temporarily locked after too many failed attempts. Please try again later.</value></data>
+  <data name="AUTH_ACCOUNT_PENDING" xml:space="preserve"><value>This account is not activated yet. Please use the link in your invitation email.</value></data>
+  <data name="AUTH_2FA_INVALID" xml:space="preserve"><value>The verification code is incorrect.</value></data>
+  <data name="AUTH_2FA_CHALLENGE_INVALID" xml:space="preserve"><value>The verification session has expired. Please sign in again.</value></data>
+  <data name="AUTH_REFRESH_INVALID" xml:space="preserve"><value>Your session has expired.</value></data>
+  <data name="AUTH_RESET_TOKEN_INVALID" xml:space="preserve"><value>The reset link is invalid or has expired.</value></data>
+  <data name="AUTH_CSRF_INVALID" xml:space="preserve"><value>Invalid request.</value></data>
+  <data name="AUTH_PASSWORD_INCORRECT" xml:space="preserve"><value>The current password is incorrect.</value></data>
+  <data name="USER_NOT_FOUND" xml:space="preserve"><value>User not found.</value></data>
+  <data name="USER_EMAIL_EXISTS" xml:space="preserve"><value>This email already exists.</value></data>
+  <data name="USER_NOT_PENDING" xml:space="preserve"><value>This user is not pending an invitation.</value></data>
+  <data name="CANNOT_LOCK_SELF" xml:space="preserve"><value>You cannot lock your own account.</value></data>
+  <data name="LAST_ADMIN" xml:space="preserve"><value>At least one active administrator must remain.</value></data>
+  <data name="INVITATION_EXPIRED" xml:space="preserve"><value>The invitation has expired.</value></data>
+  <data name="INVITATION_INVALID" xml:space="preserve"><value>The invitation is invalid.</value></data>
+  <data name="DEPARTMENT_NOT_FOUND" xml:space="preserve"><value>Department not found.</value></data>
+  <data name="DEPARTMENT_NAME_EXISTS" xml:space="preserve"><value>A department with this name already exists.</value></data>
+  <data name="DEPARTMENT_CODE_EXISTS" xml:space="preserve"><value>A department with this code already exists.</value></data>
+  <data name="DEPARTMENT_TOO_DEEP" xml:space="preserve"><value>The department tree allows at most 3 levels.</value></data>
+  <data name="DEPARTMENT_CYCLE" xml:space="preserve"><value>A department cannot be moved into itself or one of its children.</value></data>
+  <data name="DEPARTMENT_NOT_EMPTY" xml:space="preserve"><value>The department still has members or child departments.</value></data>
+  <data name="DEPARTMENT_HEAD_NOT_MEMBER" xml:space="preserve"><value>The head must be a member of the department.</value></data>
+  <data name="DEPARTMENT_HEAD_REPLACEMENT_REQUIRED" xml:space="preserve"><value>Choose a new head, or leave the position empty, for every department whose head is moving out.</value></data>
+  <data name="EMAIL_TEMPLATE_NOT_FOUND" xml:space="preserve"><value>Email template not found.</value></data>
+  <data name="EMAIL_TEMPLATE_INVALID" xml:space="preserve"><value>The template has errors. Fix the highlighted fields and save again.</value></data>
+  <data name="EMAIL_TEMPLATE_NOT_CUSTOMIZED" xml:space="preserve"><value>This language already uses the default text.</value></data>
+  <data name="DEPARTMENT_MEMBERS_REQUIRED" xml:space="preserve"><value>Select at least one person to move.</value></data>
+  <data name="LOCK_REASON_REQUIRED" xml:space="preserve"><value>Enter a reason for locking the account.</value></data>
+  <data name="IMPORT_TOO_MANY_ROWS" xml:space="preserve"><value>The file has more than 1,000 rows.</value></data>
+  <data name="IMPORT_EMPTY" xml:space="preserve"><value>The file has no data rows.</value></data>
+  <data name="IMPORT_HEADER_INVALID" xml:space="preserve"><value>The first row must contain the columns email and ho_ten.</value></data>
+  <data name="INVITE_TOO_MANY" xml:space="preserve"><value>You can invite at most 20 people at a time.</value></data>
+  <data name="ROLE_NOT_FOUND" xml:space="preserve"><value>Role not found.</value></data>
+  <data name="ROLE_NAME_EXISTS" xml:space="preserve"><value>A role with this name already exists.</value></data>
+  <data name="ROLE_HAS_MEMBERS" xml:space="preserve"><value>The role still has members; reassign them first.</value></data>
+  <data name="ROLE_IS_SYSTEM" xml:space="preserve"><value>System roles cannot be modified or deleted.</value></data>
+  <data name="ROLE_IS_DEFAULT" xml:space="preserve"><value>This is the default role. Choose another default role first.</value></data>
+  <data name="ROLE_REPLACEMENT_REQUIRED" xml:space="preserve"><value>Choose a different role to move the members to.</value></data>
+  <data name="ROLE_DEFAULT_INVALID" xml:space="preserve"><value>This role cannot be the default role.</value></data>
+  <data name="PERMISSION_UNKNOWN" xml:space="preserve"><value>Unknown permission code.</value></data>
+  <data name="SCOPE_NOT_SUPPORTED" xml:space="preserve"><value>This permission does not support the selected data scope.</value></data>
+  <data name="SELF_LOCKOUT" xml:space="preserve"><value>This change would remove your own ability to manage roles.</value></data>
+  <data name="SESSION_NOT_FOUND" xml:space="preserve"><value>Session not found.</value></data>
+  <data name="ADMIN_CONTACT_NOT_FOUND" xml:space="preserve"><value>No administrator is available to contact.</value></data>
+  <data name="TWO_FACTOR_ALREADY_ENABLED" xml:space="preserve"><value>Two-factor authentication is already enabled.</value></data>
+  <data name="TWO_FACTOR_NOT_ENABLED" xml:space="preserve"><value>Two-factor authentication is not enabled.</value></data>
+  <data name="PREFERENCE_INVALID" xml:space="preserve"><value>The preference value is invalid.</value></data>
+  <data name="USER_EMAIL_TAKEN_BY" xml:space="preserve"><value>This email already belongs to {0}. Each email can be used for one account only.</value></data>
+  <data name="EMAIL_CHANGE_INVALID" xml:space="preserve"><value>The email confirmation link is invalid.</value></data>
+  <data name="EMAIL_CHANGE_EXPIRED" xml:space="preserve"><value>The email confirmation link has expired.</value></data>
+  <data name="EXPORT_NOT_FOUND" xml:space="preserve"><value>This export file does not exist.</value></data>
+  <data name="EXPORT_EXPIRED" xml:space="preserve"><value>This download link has expired. Run the export again.</value></data>
+  <data name="EMAIL_CHANGE_NOT_FOUND" xml:space="preserve"><value>There is no pending email change for this account.</value></data>
+  <data name="ROLE_SELF_CHANGE" xml:space="preserve"><value>You cannot change your own role.</value></data>
+  <data name="PRIVILEGE_ESCALATION" xml:space="preserve"><value>You cannot grant or manage more access than you have yourself.</value></data>
+  <data name="STALE_VERSION" xml:space="preserve">
+    <value>Someone else changed this while you were editing. Load the new version first.</value>
+  </data>
+  <data name="CRED_LINK_NOT_FOUND" xml:space="preserve"><value>Link not found.</value></data>
+  <data name="CRED_TEMPLATE_NOT_FOUND" xml:space="preserve"><value>Template not found.</value></data>
+  <data name="CRED_TOO_MANY_FIELDS" xml:space="preserve"><value>Too many fields.</value></data>
+  <data name="CRED_FIELD_KEY_DUPLICATE" xml:space="preserve"><value>Another field already uses this key. Every field needs its own key.</value></data>
+  <data name="CRED_PUBLIC_KEY_INVALID" xml:space="preserve"><value>Could not read the public key. Paste the whole block, from the BEGIN line to the END line.</value></data>
+  <data name="CRED_PRIVATE_KEY_INVALID" xml:space="preserve"><value>Could not read the key or certificate. Paste the whole PEM block.</value></data>
+  <data name="CRED_FILE_NOT_ALLOWED" xml:space="preserve"><value>This file type is not allowed.</value></data>
+  <data name="CRED_FILE_TOO_LARGE" xml:space="preserve"><value>The file is too large.</value></data>
+  <data name="CRED_ACTION_NOT_ALLOWED" xml:space="preserve"><value>This cannot be done to the link in its current state.</value></data>
+  <data name="CRED_LINK_UNAVAILABLE" xml:space="preserve"><value>This link can no longer be used.</value></data>
+  <data name="CRED_LINK_LOCKED" xml:space="preserve"><value>This link is locked.</value></data>
+  <data name="CRED_CODE_INVALID" xml:space="preserve"><value>The code is not correct.</value></data>
+  <data name="CRED_CODE_EXPIRED" xml:space="preserve"><value>The code has expired. Ask for a new one.</value></data>
+  <data name="CRED_CODE_WAIT" xml:space="preserve"><value>Wait a moment before asking for another code.</value></data>
+  <data name="CRED_CODE_LIMIT" xml:space="preserve"><value>No more codes can be sent for this link.</value></data>
+  <data name="CRED_EMAIL_FAILED" xml:space="preserve"><value>The email could not be sent. Try again.</value></data>
+  <data name="CRED_SESSION_EXPIRED" xml:space="preserve"><value>Your visit has expired. Start again from the link.</value></data>
+  <data name="CRED_REVEAL_2FA_REQUIRED" xml:space="preserve"><value>Turn on two-factor authentication to see secret values.</value></data>
+  <data name="CRED_REVEAL_2FA_INVALID" xml:space="preserve"><value>The code is not correct.</value></data>
+  <data name="CRED_REVEAL_BLOCKED" xml:space="preserve"><value>Too many wrong codes. Try again in 15 minutes.</value></data>
+  <data name="CRED_VALUE_GONE" xml:space="preserve"><value>This value has been deleted.</value></data>
+  <data name="CRED_URL_HTTPS_REQUIRED" xml:space="preserve"><value>The address must start with https://.</value></data>
+  <data name="CRED_PRIVATE_KEY_IS_PUBLIC" xml:space="preserve"><value>This is a public key. A private key is needed.</value></data>
+  <data name="CRED_KEY_PASSPHRASE_REQUIRED" xml:space="preserve"><value>This key has a passphrase. Enter it.</value></data>
+  <data name="CRED_TOO_MANY_DECIMALS" xml:space="preserve"><value>Too many digits after the decimal separator.</value></data>
+</root>

@@ -1,0 +1,131 @@
+export const realtimeVi = {
+  conn: {
+    reconnecting: 'Đang kết nối lại…',
+    offline: 'Mất kết nối · Thử lại',
+  },
+  revoked: {
+    lockedTitle: 'Tài khoản của bạn đã bị khoá',
+    signedOutTitle: 'Bạn đã bị đăng xuất',
+    user_locked:
+      '{{by}} khoá tài khoản lúc {{time}}. Bạn đã bị đăng xuất khỏi mọi thiết bị. Cần mở lại thì liên hệ quản trị viên hoặc phòng Nhân sự.',
+    user_locked_auto:
+      'Tài khoản bị khoá lúc {{time}}. Bạn đã bị đăng xuất khỏi mọi thiết bị. Cần mở lại thì liên hệ quản trị viên hoặc phòng Nhân sự.',
+    revoked_by_admin: '{{by}} đã đăng xuất phiên này của bạn lúc {{time}}.',
+    revoked_by_user: 'Phiên này đã được đăng xuất từ một thiết bị khác của bạn lúc {{time}}.',
+    credentials_reset: '{{by}} đã đặt lại thông tin đăng nhập của bạn lúc {{time}}.',
+    password_reset: 'Mật khẩu của tài khoản vừa được đặt lại lúc {{time}}.',
+    other: 'Phiên đăng nhập này đã bị thu hồi lúc {{time}}.',
+    someone: 'Quản trị viên',
+    login: 'Về trang đăng nhập',
+  },
+  perms: {
+    title: 'Quyền của bạn vừa thay đổi',
+    toastText: 'Menu và các nút đã cập nhật theo quyền mới.',
+    rolesChanged: '{{by}} đổi vai trò của bạn từ {{from}} sang {{to}} lúc {{time}}.',
+    permsChanged: '{{by}} đổi quyền của bạn lúc {{time}}.',
+    lostPage: 'Bạn không còn quyền ở trang {{page}}.',
+    lostLabel: 'Bạn không còn làm được',
+    home: 'Về bảng điều khiển',
+  },
+  toast: {
+    exportTitle: 'File đã sẵn sàng',
+    exportText: '{{name}} · {{size}} · tải được trong {{hours}} giờ',
+    download: 'Tải về',
+    view: 'Xem',
+    batch: '{{count}} thông báo mới',
+    open: 'Mở',
+  },
+  stale: {
+    title: '{{by}} vừa lưu {{what}} này lúc {{time}}',
+    titleUser: '{{by}} vừa sửa thông tin của {{name}}',
+    text: 'Tải bản mới để sửa tiếp trên dữ liệu đúng; những ô bạn đã sửa mà người kia không đụng tới sẽ được giữ lại.',
+    load: 'Tải bản mới',
+    roleKept:
+      'Bạn có {{count}} thay đổi chưa lưu. Tải bản mới thì {{count}} thay đổi của bạn được giữ lại, vì họ không sửa các quyền đó.',
+    roleOverlap:
+      'Bạn có {{count}} thay đổi chưa lưu. Tải bản mới thì các thay đổi này được giữ lại; {{overlap}} quyền cả hai cùng sửa sẽ theo lựa chọn của bạn.',
+    roleConflictTitle: 'Họ cũng đã sửa các quyền này',
+    roleConflictText: '{{names}}. Đang giữ lựa chọn của bạn, hãy kiểm tra lại trước khi lưu.',
+    seeTheirs: 'Xem họ đổi gì',
+    conflict: 'Họ đã đổi thành {{value}}',
+    conflictOther: 'Họ cũng đã đổi mục này',
+    fieldChanged: '{{field}} đã đổi thành {{value}}.',
+    saveBlocked: 'tải bản mới trước khi lưu',
+    someone: 'Người khác',
+    what: {
+      role: 'vai trò',
+      department: 'phòng ban',
+      settings: 'cài đặt',
+      emailTemplate: 'mẫu email',
+      user: 'người dùng',
+      profile: 'hồ sơ',
+    },
+    empty: '(để trống)',
+  },
+}
+
+export const realtimeEn: typeof realtimeVi = {
+  conn: {
+    reconnecting: 'Reconnecting…',
+    offline: 'Connection lost · Retry',
+  },
+  revoked: {
+    lockedTitle: 'Your account has been locked',
+    signedOutTitle: 'You have been signed out',
+    user_locked:
+      '{{by}} locked the account at {{time}}. You have been signed out on every device. Contact an administrator or HR to have it unlocked.',
+    user_locked_auto:
+      'The account was locked at {{time}}. You have been signed out on every device. Contact an administrator or HR to have it unlocked.',
+    revoked_by_admin: '{{by}} signed this session out at {{time}}.',
+    revoked_by_user: 'This session was signed out from another of your devices at {{time}}.',
+    credentials_reset: '{{by}} reset your sign-in details at {{time}}.',
+    password_reset: 'The password of this account was reset at {{time}}.',
+    other: 'This session was revoked at {{time}}.',
+    someone: 'An administrator',
+    login: 'Go to sign-in',
+  },
+  perms: {
+    title: 'Your permissions just changed',
+    toastText: 'The menu and buttons now follow the new permissions.',
+    rolesChanged: '{{by}} changed your role from {{from}} to {{to}} at {{time}}.',
+    permsChanged: '{{by}} changed your permissions at {{time}}.',
+    lostPage: 'You no longer have access to the {{page}} page.',
+    lostLabel: 'You can no longer',
+    home: 'Go to dashboard',
+  },
+  toast: {
+    exportTitle: 'Your file is ready',
+    exportText: '{{name}} · {{size}} · available for {{hours}} hours',
+    download: 'Download',
+    view: 'View',
+    batch: '{{count}} new notifications',
+    open: 'Open',
+  },
+  stale: {
+    title: '{{by}} saved this {{what}} at {{time}}',
+    titleUser: '{{by}} just edited {{name}}',
+    text: 'Load the new version to keep editing on current data; fields you changed and they did not are kept.',
+    load: 'Load new version',
+    roleKept:
+      'You have {{count}} unsaved changes. Loading the new version keeps all {{count}}, because they did not edit those permissions.',
+    roleOverlap:
+      'You have {{count}} unsaved changes. Loading the new version keeps them; {{overlap}} permissions you both edited keep your choice.',
+    roleConflictTitle: 'They edited these permissions too',
+    roleConflictText: '{{names}}. Your choice is kept, check it before saving.',
+    seeTheirs: 'See what they changed',
+    conflict: 'They changed it to {{value}}',
+    conflictOther: 'They changed this too',
+    fieldChanged: '{{field}} is now {{value}}.',
+    saveBlocked: 'load the new version before saving',
+    someone: 'Someone else',
+    what: {
+      role: 'role',
+      department: 'department',
+      settings: 'settings',
+      emailTemplate: 'email template',
+      user: 'user',
+      profile: 'profile',
+    },
+    empty: '(empty)',
+  },
+}

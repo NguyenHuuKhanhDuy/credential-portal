@@ -1,0 +1,60 @@
+# Sample production-like stack (NOT used by the dev workflow, which is docker-compose.dev.yml).
+# Copy to a private location, fill the secrets through an .env file that is not committed, then:
+#   docker compose --env-file prod.env -f docker-compose.example.yml up -d
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: portal
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+      POSTGRES_DB: portal
+    volumes: [pgdata:/var/lib/postgresql/data]
+    restart: unless-stopped
+
+  redis:
+    image: redis:7
+    restart: unless-stopped
+
+  api:
+    build: ../backend
+    depends_on: [postgres, redis]
+    environment:
+      ConnectionStrings__Default: Host=postgres;Port=5432;Database=portal;Username=portal;Password=${POSTGRES_PASSWORD}
+      Redis__ConnectionString: redis:6379
+      Jwt__Key: ${JWT_KEY:?set JWT_KEY (at least 32 random bytes, base64)}
+      Encryption__Key: ${ENCRYPTION_KEY:?set ENCRYPTION_KEY (at least 32 random bytes, base64)}
+      Seed__AdminEmail: ${ADMIN_EMAIL:?set ADMIN_EMAIL}
+      Seed__AdminPassword: ${ADMIN_PASSWORD:?set ADMIN_PASSWORD for the first start only}
+      App__FrontendBaseUrl: ${PUBLIC_URL:?set PUBLIC_URL, e.g. https://portal.example.com}
+      Cors__AllowedOrigins__0: ${PUBLIC_URL}
+      Proxy__TrustForwardedHeaders: "true"
+      # Credentials module: secret fields live in Azure Key Vault. The API refuses to start in Production without it.
+      Credentials__SecretStore: AzureKeyVault
+      Credentials__KeyVaultUri: ${KEY_VAULT_URI:?set KEY_VAULT_URI, e.g. https://name.vault.azure.net}
+      # Sign-in of DefaultAzureCredential; leave empty when the host has a managed identity.
+      AZURE_TENANT_ID: ${AZURE_TENANT_ID:-}
+      AZURE_CLIENT_ID: ${AZURE_CLIENT_ID:-}
+      AZURE_CLIENT_SECRET: ${AZURE_CLIENT_SECRET:-}
+      # Address partner links are built from; empty uses PUBLIC_URL.
+      App__PublicBaseUrl: ${PUBLIC_LINK_URL:-}
+      # appsettings.json is a sample with developer settings; keep these off in production.
+      Email__LogLinks: "false"
+      Swagger__Enabled: "false"
+      # Uploads stay on a volume by default. For S3/R2/MinIO or Azure Blob set Storage__Provider and its section instead.
+      # Optional: Otel__Endpoint: http://otel-collector:4317
+    volumes: [files:/app/App_Data/files]
+    restart: unless-stopped
+
+  web:
+    build: ../frontend
+    depends_on: [api]
+    environment:
+      API_UPSTREAM: http://api:8080
+      # Address or CIDR of the TLS proxy in front, so that the real client address reaches the API.
+      TRUSTED_PROXY: ${TRUSTED_PROXY:-127.0.0.1}
+    ports: ["8080:80"]   # put a TLS-terminating proxy in front of this port
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  files:

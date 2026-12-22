@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="EXH_ERR_001" xml:space="preserve"><value>Đã xảy ra lỗi hệ thống. Vui lòng thử lại sau.</value></data>
+  <data name="VALIDATION_FAILED" xml:space="preserve"><value>Dữ liệu không hợp lệ.</value></data>
+  <data name="UNAUTHORIZED" xml:space="preserve"><value>Bạn cần đăng nhập để tiếp tục.</value></data>
+  <data name="FORBIDDEN" xml:space="preserve"><value>Bạn không có quyền thực hiện thao tác này.</value></data>
+  <data name="NOT_FOUND" xml:space="preserve"><value>Không tìm thấy dữ liệu.</value></data>
+  <data name="RATE_LIMITED" xml:space="preserve"><value>Bạn thao tác quá nhanh. Vui lòng thử lại sau ít phút.</value></data>
+  <data name="MAINTENANCE" xml:space="preserve"><value>Hệ thống đang bảo trì.</value></data>
+  <data name="FIELD_REQUIRED" xml:space="preserve"><value>Trường này là bắt buộc.</value></data>
+  <data name="FIELD_EMAIL_INVALID" xml:space="preserve"><value>Email không hợp lệ.</value></data>
+  <data name="FIELD_TOO_LONG" xml:space="preserve"><value>Giá trị quá dài.</value></data>
+  <data name="FIELD_PASSWORD_WEAK" xml:space="preserve"><value>Mật khẩu cần tối thiểu 10 ký tự, gồm chữ hoa, chữ thường và số.</value></data>
+  <data name="FIELD_INVALID" xml:space="preserve"><value>Giá trị không hợp lệ.</value></data>
+  <data name="AUTH_INVALID_CREDENTIALS" xml:space="preserve"><value>Email hoặc mật khẩu không đúng.</value></data>
+  <data name="AUTH_ACCOUNT_LOCKED" xml:space="preserve"><value>Tài khoản đã bị khoá. Vui lòng liên hệ quản trị viên.</value></data>
+  <data name="AUTH_TEMP_LOCKED" xml:space="preserve"><value>Tài khoản tạm khoá do nhập sai nhiều lần. Vui lòng thử lại sau.</value></data>
+  <data name="AUTH_ACCOUNT_PENDING" xml:space="preserve"><value>Tài khoản chưa được kích hoạt. Vui lòng dùng liên kết trong email mời.</value></data>
+  <data name="AUTH_2FA_INVALID" xml:space="preserve"><value>Mã xác thực không đúng.</value></data>
+  <data name="AUTH_2FA_CHALLENGE_INVALID" xml:space="preserve"><value>Phiên xác thực đã hết hạn. Vui lòng đăng nhập lại.</value></data>
+  <data name="AUTH_REFRESH_INVALID" xml:space="preserve"><value>Phiên đăng nhập đã hết hạn.</value></data>
+  <data name="AUTH_RESET_TOKEN_INVALID" xml:space="preserve"><value>Liên kết đặt lại mật khẩu không hợp lệ hoặc đã hết hạn.</value></data>
+  <data name="AUTH_CSRF_INVALID" xml:space="preserve"><value>Yêu cầu không hợp lệ.</value></data>
+  <data name="AUTH_PASSWORD_INCORRECT" xml:space="preserve"><value>Mật khẩu hiện tại không đúng.</value></data>
+  <data name="USER_NOT_FOUND" xml:space="preserve"><value>Không tìm thấy người dùng.</value></data>
+  <data name="USER_EMAIL_EXISTS" xml:space="preserve"><value>Email này đã tồn tại.</value></data>
+  <data name="USER_NOT_PENDING" xml:space="preserve"><value>Người dùng này không ở trạng thái chờ chấp nhận.</value></data>
+  <data name="CANNOT_LOCK_SELF" xml:space="preserve"><value>Bạn không thể tự khoá tài khoản của mình.</value></data>
+  <data name="LAST_ADMIN" xml:space="preserve"><value>Hệ thống phải còn ít nhất một quản trị viên đang hoạt động.</value></data>
+  <data name="INVITATION_EXPIRED" xml:space="preserve"><value>Lời mời đã hết hạn.</value></data>
+  <data name="INVITATION_INVALID" xml:space="preserve"><value>Lời mời không hợp lệ.</value></data>
+  <data name="DEPARTMENT_NOT_FOUND" xml:space="preserve"><value>Không tìm thấy phòng ban.</value></data>
+  <data name="DEPARTMENT_NAME_EXISTS" xml:space="preserve"><value>Tên phòng ban đã tồn tại.</value></data>
+  <data name="DEPARTMENT_CODE_EXISTS" xml:space="preserve"><value>Mã phòng ban đã tồn tại.</value></data>
+  <data name="DEPARTMENT_TOO_DEEP" xml:space="preserve"><value>Cây phòng ban tối đa 3 cấp.</value></data>
+  <data name="DEPARTMENT_CYCLE" xml:space="preserve"><value>Không thể chuyển phòng ban vào chính nó hoặc phòng con của nó.</value></data>
+  <data name="DEPARTMENT_NOT_EMPTY" xml:space="preserve"><value>Phòng ban còn thành viên hoặc phòng con.</value></data>
+  <data name="DEPARTMENT_HEAD_NOT_MEMBER" xml:space="preserve"><value>Trưởng phòng phải là thành viên của phòng ban.</value></data>
+  <data name="DEPARTMENT_HEAD_REPLACEMENT_REQUIRED" xml:space="preserve"><value>Hãy chọn trưởng phòng mới hoặc để trống cho mỗi phòng ban có trưởng phòng đang chuyển đi.</value></data>
+  <data name="EMAIL_TEMPLATE_NOT_FOUND" xml:space="preserve"><value>Không tìm thấy mẫu email.</value></data>
+  <data name="EMAIL_TEMPLATE_INVALID" xml:space="preserve"><value>Mẫu có lỗi. Hãy sửa các ô được đánh dấu rồi lưu lại.</value></data>
+  <data name="EMAIL_TEMPLATE_NOT_CUSTOMIZED" xml:space="preserve"><value>Ngôn ngữ này đang dùng nội dung mặc định.</value></data>
+  <data name="DEPARTMENT_MEMBERS_REQUIRED" xml:space="preserve"><value>Hãy chọn ít nhất một người để chuyển.</value></data>
+  <data name="LOCK_REASON_REQUIRED" xml:space="preserve"><value>Hãy nhập lý do khoá tài khoản.</value></data>
+  <data name="IMPORT_TOO_MANY_ROWS" xml:space="preserve"><value>File có quá 1.000 dòng.</value></data>
+  <data name="IMPORT_EMPTY" xml:space="preserve"><value>File không có dòng dữ liệu nào.</value></data>
+  <data name="IMPORT_HEADER_INVALID" xml:space="preserve"><value>Dòng đầu phải có các cột email và ho_ten.</value></data>
+  <data name="INVITE_TOO_MANY" xml:space="preserve"><value>Mỗi lần mời tối đa 20 người.</value></data>
+  <data name="ROLE_NOT_FOUND" xml:space="preserve"><value>Không tìm thấy vai trò.</value></data>
+  <data name="ROLE_NAME_EXISTS" xml:space="preserve"><value>Tên vai trò đã tồn tại.</value></data>
+  <data name="ROLE_HAS_MEMBERS" xml:space="preserve"><value>Vai trò còn thành viên, hãy chuyển họ sang vai trò khác trước.</value></data>
+  <data name="ROLE_IS_SYSTEM" xml:space="preserve"><value>Vai trò hệ thống không thể chỉnh sửa hoặc xoá.</value></data>
+  <data name="ROLE_IS_DEFAULT" xml:space="preserve"><value>Đây là vai trò mặc định. Hãy chọn vai trò mặc định khác trước.</value></data>
+  <data name="ROLE_REPLACEMENT_REQUIRED" xml:space="preserve"><value>Hãy chọn một vai trò khác để chuyển các thành viên sang.</value></data>
+  <data name="ROLE_DEFAULT_INVALID" xml:space="preserve"><value>Vai trò này không thể làm vai trò mặc định.</value></data>
+  <data name="PERMISSION_UNKNOWN" xml:space="preserve"><value>Mã quyền không tồn tại.</value></data>
+  <data name="SCOPE_NOT_SUPPORTED" xml:space="preserve"><value>Quyền này không hỗ trợ phạm vi dữ liệu đã chọn.</value></data>
+  <data name="SELF_LOCKOUT" xml:space="preserve"><value>Thay đổi này sẽ khiến bạn mất quyền quản lý vai trò.</value></data>
+  <data name="SESSION_NOT_FOUND" xml:space="preserve"><value>Không tìm thấy phiên đăng nhập.</value></data>
+  <data name="ADMIN_CONTACT_NOT_FOUND" xml:space="preserve"><value>Chưa có quản trị viên để liên hệ.</value></data>
+  <data name="TWO_FACTOR_ALREADY_ENABLED" xml:space="preserve"><value>Xác thực 2 bước đã được bật.</value></data>
+  <data name="TWO_FACTOR_NOT_ENABLED" xml:space="preserve"><value>Xác thực 2 bước chưa được bật.</value></data>
+  <data name="PREFERENCE_INVALID" xml:space="preserve"><value>Giá trị tuỳ chọn không hợp lệ.</value></data>
+  <data name="USER_EMAIL_TAKEN_BY" xml:space="preserve"><value>Email này đang thuộc tài khoản {0}. Mỗi email chỉ dùng cho một tài khoản.</value></data>
+  <data name="EMAIL_CHANGE_INVALID" xml:space="preserve"><value>Liên kết xác nhận email không hợp lệ.</value></data>
+  <data name="EMAIL_CHANGE_EXPIRED" xml:space="preserve"><value>Liên kết xác nhận email đã hết hạn.</value></data>
+  <data name="EXPORT_NOT_FOUND" xml:space="preserve"><value>Không tìm thấy file xuất này.</value></data>
+  <data name="EXPORT_EXPIRED" xml:space="preserve"><value>Link tải đã hết hạn. Hãy xuất lại.</value></data>
+  <data name="EMAIL_CHANGE_NOT_FOUND" xml:space="preserve"><value>Tài khoản này không có yêu cầu đổi email nào đang chờ.</value></data>
+  <data name="ROLE_SELF_CHANGE" xml:space="preserve"><value>Bạn không thể tự đổi vai trò của chính mình.</value></data>
+  <data name="PRIVILEGE_ESCALATION" xml:space="preserve"><value>Bạn không thể cấp hoặc quản lý quyền cao hơn quyền của chính mình.</value></data>
+  <data name="STALE_VERSION" xml:space="preserve">
+    <value>Người khác vừa sửa mục này khi bạn đang sửa. Hãy tải bản mới trước.</value>
+  </data>
+  <data name="CRED_LINK_NOT_FOUND" xml:space="preserve"><value>Không tìm thấy link.</value></data>
+  <data name="CRED_TEMPLATE_NOT_FOUND" xml:space="preserve"><value>Không tìm thấy mẫu.</value></data>
+  <data name="CRED_TOO_MANY_FIELDS" xml:space="preserve"><value>Quá nhiều trường.</value></data>
+  <data name="CRED_FIELD_KEY_DUPLICATE" xml:space="preserve"><value>Trùng khoá với trường khác. Mỗi trường cần một khoá riêng.</value></data>
+  <data name="CRED_PUBLIC_KEY_INVALID" xml:space="preserve"><value>Không đọc được public key. Dán nguyên khối từ dòng -----BEGIN PUBLIC KEY----- tới -----END PUBLIC KEY-----.</value></data>
+  <data name="CRED_PRIVATE_KEY_INVALID" xml:space="preserve"><value>Không đọc được khoá hoặc chứng chỉ. Dán nguyên khối PEM.</value></data>
+  <data name="CRED_FILE_NOT_ALLOWED" xml:space="preserve"><value>Loại file này không được phép.</value></data>
+  <data name="CRED_FILE_TOO_LARGE" xml:space="preserve"><value>File quá lớn.</value></data>
+  <data name="CRED_ACTION_NOT_ALLOWED" xml:space="preserve"><value>Không làm được thao tác này với link ở trạng thái hiện tại.</value></data>
+  <data name="CRED_LINK_UNAVAILABLE" xml:space="preserve"><value>Link không còn dùng được.</value></data>
+  <data name="CRED_LINK_LOCKED" xml:space="preserve"><value>Link đã bị khoá.</value></data>
+  <data name="CRED_CODE_INVALID" xml:space="preserve"><value>Mã không đúng.</value></data>
+  <data name="CRED_CODE_EXPIRED" xml:space="preserve"><value>Mã đã hết hạn. Hãy gửi lại mã mới.</value></data>
+  <data name="CRED_CODE_WAIT" xml:space="preserve"><value>Chờ một chút rồi gửi lại mã.</value></data>
+  <data name="CRED_CODE_LIMIT" xml:space="preserve"><value>Link này đã hết lượt gửi mã.</value></data>
+  <data name="CRED_EMAIL_FAILED" xml:space="preserve"><value>Không gửi được email. Thử lại.</value></data>
+  <data name="CRED_SESSION_EXPIRED" xml:space="preserve"><value>Phiên đã hết hạn. Mở lại link để làm tiếp.</value></data>
+  <data name="CRED_REVEAL_2FA_REQUIRED" xml:space="preserve"><value>Bật xác thực hai lớp để xem giá trị bí mật.</value></data>
+  <data name="CRED_REVEAL_2FA_INVALID" xml:space="preserve"><value>Mã không đúng.</value></data>
+  <data name="CRED_REVEAL_BLOCKED" xml:space="preserve"><value>Nhập sai quá nhiều lần. Thử lại sau 15 phút.</value></data>
+  <data name="CRED_VALUE_GONE" xml:space="preserve"><value>Giá trị này đã bị xoá.</value></data>
+  <data name="CRED_URL_HTTPS_REQUIRED" xml:space="preserve"><value>Địa chỉ phải bắt đầu bằng https://.</value></data>
+  <data name="CRED_PRIVATE_KEY_IS_PUBLIC" xml:space="preserve"><value>Đây là public key. Trường này cần private key.</value></data>
+  <data name="CRED_KEY_PASSPHRASE_REQUIRED" xml:space="preserve"><value>Key này có mật khẩu. Nhập mật khẩu của key.</value></data>
+  <data name="CRED_TOO_MANY_DECIMALS" xml:space="preserve"><value>Quá số chữ số lẻ cho phép.</value></data>
+</root>

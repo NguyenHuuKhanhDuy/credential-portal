@@ -1,0 +1,375 @@
+/* Additions to the UI kit (only what the kit lacks to run the real app). Every item must appear on the /_kit page.
+   Uses only tokens from ui-kit.css. */
+
+html,
+body,
+#root {
+  min-height: 100vh;
+  margin: 0;
+}
+body {
+  background: var(--bg);
+}
+
+/* Toast stack (the kit only draws a single toast) */
+.ui-toast-region {
+  position: fixed;
+  right: var(--space-6);
+  bottom: var(--space-6);
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  pointer-events: none;
+}
+/* With a floating save bar on the page the toasts sit above it */
+.ui-toast-region--above-bar,
+body:has(.ui-savebar--float) .ui-toast-region {
+  bottom: calc(var(--space-6) + 72px);
+}
+.ui-toast-region > .ui-toast {
+  pointer-events: auto;
+}
+
+/* Menu/Tooltip/Dialog render in a Portal, so they must sit above the overlay */
+.ui-overlay {
+  z-index: 50;
+}
+[data-radix-popper-content-wrapper] {
+  z-index: 70 !important;
+}
+
+/* Table in the "Compact" density setting */
+[data-density='compact'] .ui-table td,
+[data-density='compact'] .ui-table tbody th {
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+/* Skip link to the main content (accessibility) */
+.ui-skip {
+  position: absolute;
+  left: var(--space-2);
+  top: -48px;
+  z-index: 80;
+}
+.ui-skip:focus {
+  top: var(--space-2);
+}
+
+/* Link-styled button (inline actions such as "Resend invitation") */
+button.ui-link {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* Admin shell: the app is exactly one screen tall and the page itself never scrolls.
+   Only two regions scroll on their own: the menu list in the sidebar and the content under the topbar. */
+html,
+body,
+#root {
+  height: 100%;
+}
+.ui-app {
+  height: 100dvh;
+  box-sizing: border-box;
+  overflow: hidden;
+  flex-wrap: nowrap;
+}
+.ui-app > .ui-sidebar {
+  align-self: stretch;
+  min-height: 0;
+}
+.ui-app > .ui-sidebar > .ui-nav {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+}
+.ui-app > .ui-sidebar > .ui-brand,
+.ui-app > .ui-sidebar > .ui-sidebar__foot {
+  flex: none;
+}
+.ui-app > .ui-panel {
+  min-height: 0;
+}
+.ui-panel > .ui-topbar {
+  flex: none;
+}
+.ui-panel__body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+.ui-panel__body > * {
+  flex-shrink: 0;
+}
+.ui-panel__body > .ui-split {
+  flex: 1 0 auto;
+}
+
+/* Staff site: the header stays at the top, only the content below it scrolls. */
+.ui-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.ui-settings-layout__nav {
+  position: sticky;
+  top: calc(64px + var(--space-6));
+}
+
+/* A flyout drawn inside the nav (as in the design file) must not be clipped by the scrolling list; the app renders it in a portal. */
+.ui-app > .ui-sidebar > .ui-nav:has(> .ui-nav__group > .ui-nav__flyout) {
+  overflow: visible;
+}
+
+.ui-brand__mark img {
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+}
+
+/* The page fills the scrolling region so a floating save bar can sit at its bottom; the staff site fills the window. */
+.ui-panel__body > .ui-page {
+  flex: 1 0 auto;
+}
+
+/* Split page: the app has a scrolling region between the panel and the page, so the page takes exactly its height. */
+.ui-panel__body > .ui-page.ui-page--split {
+  flex: 1 1 0;
+  min-height: 0;
+  overflow: hidden;
+}
+/* Menus, lists and calendars open in a portal here, so an open one must not unclip (and so jump) its column. */
+.ui-page--split .ui-tpl__main:has([aria-expanded='true']),
+.ui-page--split .ui-tpl__aside:has([aria-expanded='true']) {
+  overflow: hidden auto;
+}
+/* The jump buttons take no room of their own, so showing one does not move what is under it. */
+.ui-page--split .ui-tpl__aside > .ui-aside-jump--up {
+  flex: none;
+  margin-bottom: calc(-1 * (var(--control-sm) + 30px + var(--space-5)));
+}
+.ui-page--split .ui-tpl__aside > .ui-aside-jump--down {
+  flex: none;
+  margin-top: calc(-1 * (var(--control-sm) + 30px + var(--space-5)));
+}
+.ui-site {
+  min-height: 100dvh;
+}
+
+/* A toast with only a title: centre the icon, the title and the close button on one line */
+.ui-toast--single {
+  align-items: center;
+}
+.ui-toast--single > svg {
+  margin-top: 0;
+}
+.ui-toast--single .ui-toast__close {
+  align-self: center;
+  margin: -4px -4px -4px 0;
+}
+
+/* Toast leaves faster than it enters (140 ms, ease-in) */
+.ui-toast.is-leaving {
+  animation: ui-toast-out var(--motion-exit, 140ms) var(--ease-in, ease-in) forwards;
+}
+@keyframes ui-toast-out {
+  to {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ui-toast.is-leaving {
+    animation: ui-toast-out 100ms linear forwards;
+    transform: none;
+  }
+}
+
+/* The kit draws its wide menu with absolute positioning and a 280px minimum; a menu in a portal sizes to its content,
+   so the width is capped to keep long notes wrapping the way the design shows them. */
+.ui-menu--wide {
+  max-width: 280px;
+}
+
+/* Radix renders a disabled menu item as a div, so the kit's :disabled rule needs the attribute form too. */
+.ui-menu__item[data-disabled] {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* A selected option is drawn with one real 2px border (the margin gives back the extra pixel, so nothing moves).
+   The kit's 1px border plus 1px shadow leaves the rounded corners paler, because each layer covers only half a pixel there. */
+.ui-option[aria-checked='true'],
+.ui-option[aria-pressed='true'] {
+  border-width: 2px;
+  margin: -1px;
+  border-color: var(--primary);
+  box-shadow: none;
+  background: var(--primary-soft);
+}
+.ui-option[aria-checked='true'] .ui-option__mark {
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
+/* The scrolling body clips whatever sticks out of it, which cut the top of a selected card's 1px ring.
+   A constant 4px of top padding (taken from the header's bottom padding, so the spacing is unchanged) keeps the ring whole,
+   and being constant it never changes the scroll range. */
+.ui-dialog__header {
+  padding-bottom: 12px;
+}
+.ui-dialog__body,
+.ui-dialog:has(.ui-dialog__body.is-scrolled) .ui-dialog__body {
+  padding-top: 4px;
+}
+
+/* A selected option that also holds focus keeps its border and adds the focus halo around it. */
+.ui-option[aria-checked='true']:focus-visible,
+.ui-option[aria-pressed='true']:focus-visible {
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+/* The open language button gets the same treatment as a selected option: one real 2px border instead of a border plus a
+   1px shadow ring, with a negative margin so the button keeps its place. */
+.ui-lang__btn[aria-expanded='true'] {
+  border-width: 2px;
+  margin: -1px;
+  border-color: var(--border-strong);
+  box-shadow: none;
+}
+.ui-lang__btn[aria-expanded='true']:focus-visible {
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+/* A blocked menu item keeps its focus so the note under the list can be reached; it is drawn like a disabled one. */
+.ui-menu__item[aria-disabled='true'] {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* A field the caller may not change stays focusable, and looks like the kit's disabled field. */
+.ui-input[aria-disabled='true'] {
+  background: var(--surface-2);
+  color: var(--text-muted);
+  border-color: var(--border);
+  cursor: not-allowed;
+}
+
+button.ui-conn {
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* The date popover is portalled, so it places and animates itself and scrolls when the window is short. */
+.ui-daterange--portal {
+  z-index: 60;
+  max-width: calc(100vw - 24px);
+  max-height: var(--radix-popover-content-available-height);
+  overflow: auto;
+  animation: ui-pop-in var(--motion-base) var(--ease-out);
+}
+.ui-daterange__inputs {
+  align-items: start;
+}
+.ui-daterange__arrow {
+  margin-top: 25px;
+}
+.ui-daterange__inputs--time + .ui-help {
+  margin-top: -8px;
+}
+@media (max-width: 640px) {
+  .ui-daterange--portal {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ui-daterange__presets {
+    flex-direction: row;
+    overflow-x: auto;
+    border-right: 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .ui-daterange__preset {
+    flex: none;
+  }
+  .ui-daterange__months {
+    grid-template-columns: 252px;
+    justify-content: center;
+  }
+  .ui-daterange__inputs--time {
+    grid-template-columns: minmax(0, 1fr) 76px;
+  }
+  .ui-daterange__inputs--time > .ui-daterange__arrow {
+    display: none;
+  }
+  .ui-daterange__foot {
+    flex-wrap: wrap;
+  }
+}
+
+/* v29 of the kit fixes the calendar's width at 528px; the app is border-box, so the padding comes on top. */
+.ui-daterange__main {
+  box-sizing: content-box;
+}
+/* The footer and the presets must not widen the popover past the calendar. */
+.ui-daterange__body {
+  width: 560px;
+}
+.ui-daterange__info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 10px;
+}
+.ui-daterange__actions {
+  display: flex;
+  gap: 10px;
+  margin-left: auto;
+}
+@media (max-width: 640px) {
+  .ui-daterange--portal {
+    width: 286px;
+  }
+  .ui-daterange__main {
+    width: 252px;
+  }
+  .ui-daterange__body {
+    width: 284px;
+  }
+  .ui-daterange__months {
+    justify-content: start;
+  }
+  .ui-daterange__info {
+    flex-basis: 100%;
+  }
+}
+
+/* A dialog description may carry a whole address, which has no place to break on its own. */
+.ui-dialog__header > div {
+  min-width: 0;
+}
+.ui-dialog__desc {
+  overflow-wrap: anywhere;
+}
+
+/* A short window must still reach everything in the brand panel, which no longer scrolls with the page. */
+.ui-auth-split > .ui-auth-split__brand {
+  overflow-y: auto;
+}
+/* A tall card must not run under the corner tools or the footer. */
+.ui-auth-split__main:has(> .ui-auth-split__form--wide) {
+  padding-top: 80px;
+  padding-bottom: 72px;
+}
+.ui-auth-split__form .ui-cell-meter > span:first-child {
+  white-space: nowrap;
+}

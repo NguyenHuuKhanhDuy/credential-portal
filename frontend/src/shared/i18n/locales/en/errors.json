@@ -1,0 +1,64 @@
+{
+  "notFound": {
+    "code": "Error 404",
+    "title": "Page not found",
+    "text": "The path <strong>{{path}}</strong> does not exist or you can no longer access it. Check the address.",
+    "staffText": "The link you opened may be outdated or mistyped.",
+    "home": "Back to home",
+    "back": "Go back"
+  },
+  "forbidden": {
+    "code": "Error 403",
+    "title": "You do not have permission to view this page",
+    "text": "The <strong>{{page}}</strong> page requires the <strong>{{permission}}</strong> permission ({{group}} group). Your current role is <strong>{{role}}</strong>, which does not include it.",
+    "home": "Back to dashboard",
+    "back": "Go back",
+    "contactSub": "{{role}} · can grant access",
+    "contactEmail": "Send email"
+  },
+  "server": {
+    "code": "Error 500",
+    "title": "The system ran into a problem",
+    "text": "It is not your fault. Data saved earlier is safe. Try again in a few minutes; if it keeps failing, send the incident code below to IT.",
+    "retry": "Try again",
+    "home": "Back to home",
+    "incident": "Incident code"
+  },
+  "maintenance": {
+    "code": "Scheduled maintenance",
+    "title": "The system is under maintenance",
+    "text": "The system is being upgraded. Sign-in is unavailable meanwhile; actions submitted earlier are kept.",
+    "reload": "Reload page"
+  },
+  "session": {
+    "title": "Your session has expired",
+    "desc": "Sign in again to continue. The open page and unsaved data are kept.",
+    "email": "Company email",
+    "password": "Password",
+    "passwordPlaceholder": "Enter password",
+    "forgot": "Forgot password?",
+    "signOut": "Sign out",
+    "signIn": "Sign in again",
+    "otpTitle": "Enter the 6-digit code"
+  },
+  "idle": {
+    "title": "You will be signed out in",
+    "desc": "You have been inactive for {{idle}}. To protect your account, the session ends after {{total}} (General settings › Security).",
+    "workBefore": "You have unsaved work open:",
+    "workAfter": "These changes are lost when the time runs out.",
+    "keep": "Keep working",
+    "signOut": "Sign out now",
+    "minutes": "{{count}} minutes",
+    "hours": "{{count}} hours",
+    "hoursMinutes": "{{hours}} h {{minutes}} min"
+  },
+  "support": "Need help? Contact IT",
+  "codes": {
+    "EXH_ERR_001": "The system ran into a problem. Please try again later.",
+    "UNKNOWN": "Something went wrong.",
+    "AUTH_REFRESH_INVALID": "Your session has expired.",
+    "RATE_LIMITED": "Too many attempts, please try again later.",
+    "MAINTENANCE": "The system is under maintenance.",
+    "NETWORK": "Cannot reach the server."
+  }
+}

@@ -1,0 +1,39 @@
+/* Data that comes from the database (names, counts, rows) differs from the design's sample data: hidden on both sides. */
+.ui-table tbody,
+.ui-sidebar .ui-nav,
+.ui-sidebar__foot,
+.ui-panel__top .ui-breadcrumb,
+.ui-sidebar .ui-badge,
+.ui-user,
+.ui-usercard,
+.ui-nav__count,
+.ui-pager,
+.ui-pagerbar,
+.ui-tabs__count,
+.ui-role-list,
+.ui-role-list * {
+  visibility: hidden !important;
+}
+
+/* The company name and logo come from the settings, which the design draws as a placeholder. */
+.ui-brand__name {
+  visibility: hidden !important;
+}
+.ui-brand__mark {
+  color: transparent !important;
+}
+.ui-mail__mark {
+  color: transparent !important;
+}
+.ui-brand__mark img {
+  visibility: hidden !important;
+}
+
+/* The design draws the mail with kit classes; the real preview is the template's own HTML in a frame. Compare the chrome only. */
+.ui-mail,
+.ui-preview-frame__canvas,
+.ui-preview-frame__stage {
+  height: 400px !important;
+  overflow: hidden;
+  visibility: hidden;
+}

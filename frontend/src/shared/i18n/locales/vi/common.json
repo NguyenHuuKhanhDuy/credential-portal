@@ -1,0 +1,83 @@
+{
+  "maintenanceBanner": {
+    "title": "Bảo trì hệ thống {{window}}.",
+    "detail": "Chi tiết",
+    "hide": "Ẩn thông báo bảo trì"
+  },
+  "brand": {
+    "name": "[Tên công ty]",
+    "admin": "Trang quản trị",
+    "staff": "Cổng nhân viên"
+  },
+  "language": "Ngôn ngữ",
+  "theme": {
+    "toggle": "Đổi giao diện sáng/tối",
+    "toDark": "Chuyển sang giao diện tối",
+    "toLight": "Chuyển sang giao diện sáng"
+  },
+  "notifications": "Thông báo",
+  "quickSearch": "Tìm nhanh",
+  "searchPlaceholder": "Tìm nhanh…",
+  "mainNav": "Điều hướng chính",
+  "collapse": "Thu gọn",
+  "expandNav": "Mở rộng thanh điều hướng",
+  "goStaffSite": "Sang site nhân viên",
+  "goAdminSite": "Trang quản trị",
+  "skipToContent": "Bỏ qua tới nội dung chính",
+  "account": "Tài khoản của tôi",
+  "signOut": "Đăng xuất",
+  "loading": "Đang tải…",
+  "section": {
+    "admin": "Quản trị",
+    "system": "Hệ thống",
+    "business": "Nghiệp vụ"
+  },
+  "nav": {
+    "admin.dashboard": "Bảng điều khiển",
+    "admin.users": "Người dùng",
+    "admin.roles": "Vai trò & phân quyền",
+    "admin.departments": "Phòng ban",
+    "admin.audit": "Nhật ký hoạt động",
+    "admin.settings": "Cài đặt chung",
+    "admin.notifications": "Thông báo",
+    "admin.account": "Tài khoản của tôi",
+    "credentials.requests": "Link nhận",
+    "credentials.shares": "Link gửi",
+    "credentials.templates": "Mẫu bộ trường",
+    "credentials.settings": "Cài đặt"
+  },
+  "staffNav": {
+    "home": "Trang chủ",
+    "settings": "Cài đặt cá nhân"
+  },
+  "copy": "Sao chép mã sự cố",
+  "copied": "Đã sao chép",
+  "languageCurrent": "Ngôn ngữ: {{name}}",
+  "languagePick": "Chọn ngôn ngữ",
+  "dialog": {
+    "moreBelow": "Còn nội dung bên dưới",
+    "alertsBelow": "Có {{count}} cảnh báo bên dưới"
+  },
+  "feedback": {
+    "saveFailed": "Chưa lưu được",
+    "inputKept": "Nội dung bạn nhập vẫn còn trong form.",
+    "retry": "Thử lại"
+  },
+  "unsaved": {
+    "pendingWork": "Thay đổi chưa lưu",
+    "region": "Thay đổi chưa lưu",
+    "count": "{{count}} thay đổi chưa lưu",
+    "list": "Các thay đổi",
+    "jump": "Bấm để tới chỗ đã sửa",
+    "leaveTitle": "Rời trang khi chưa lưu?",
+    "leaveDesc": "Bạn có {{count}} thay đổi chưa lưu. Rời trang thì các thay đổi này mất.",
+    "discardAndLeave": "Bỏ thay đổi và rời đi",
+    "stay": "Ở lại",
+    "saveAndLeave": "Lưu và rời đi",
+    "on": "Bật",
+    "off": "Tắt",
+    "empty": "(trống)",
+    "changed": "Đã đổi",
+    "unchanged": "Giữ nguyên"
+  }
+}

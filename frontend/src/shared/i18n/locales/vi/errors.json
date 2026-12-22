@@ -1,0 +1,64 @@
+{
+  "notFound": {
+    "code": "Lỗi 404",
+    "title": "Không tìm thấy trang",
+    "text": "Đường dẫn <strong>{{path}}</strong> không tồn tại hoặc bạn không còn truy cập được. Kiểm tra lại đường dẫn.",
+    "staffText": "Liên kết bạn mở có thể đã cũ hoặc gõ sai.",
+    "home": "Về trang chủ",
+    "back": "Quay lại trang trước"
+  },
+  "forbidden": {
+    "code": "Lỗi 403",
+    "title": "Bạn chưa có quyền xem trang này",
+    "text": "Trang <strong>{{page}}</strong> cần quyền <strong>{{permission}}</strong> (nhóm {{group}}). Vai trò hiện tại của bạn là <strong>{{role}}</strong>, chưa có quyền này.",
+    "home": "Về bảng điều khiển",
+    "back": "Quay lại trang trước",
+    "contactSub": "{{role}} · có thể cấp quyền",
+    "contactEmail": "Gửi email"
+  },
+  "server": {
+    "code": "Lỗi 500",
+    "title": "Hệ thống đang gặp sự cố",
+    "text": "Không phải do bạn. Dữ liệu đã lưu trước đó vẫn an toàn. Thử lại sau ít phút; nếu vẫn lỗi, gửi mã sự cố bên dưới cho bộ phận IT.",
+    "retry": "Thử lại",
+    "home": "Về trang chủ",
+    "incident": "Mã sự cố"
+  },
+  "maintenance": {
+    "code": "Bảo trì theo lịch",
+    "title": "Hệ thống đang bảo trì",
+    "text": "Hệ thống đang được nâng cấp. Trong thời gian này không đăng nhập được; các thao tác đã gửi trước đó vẫn được giữ.",
+    "reload": "Tải lại trang"
+  },
+  "session": {
+    "title": "Phiên đăng nhập đã hết hạn",
+    "desc": "Đăng nhập lại để tiếp tục, trang đang mở và dữ liệu chưa lưu được giữ nguyên.",
+    "email": "Email công ty",
+    "password": "Mật khẩu",
+    "passwordPlaceholder": "Nhập mật khẩu",
+    "forgot": "Quên mật khẩu?",
+    "signOut": "Đăng xuất",
+    "signIn": "Đăng nhập lại",
+    "otpTitle": "Nhập mã xác thực 6 số"
+  },
+  "idle": {
+    "title": "Bạn sẽ bị đăng xuất sau",
+    "desc": "Bạn không thao tác gì trong {{idle}}. Phiên tự đăng xuất sau {{total}} để bảo vệ tài khoản (Cài đặt chung › Bảo mật).",
+    "workBefore": "Bạn đang mở dở",
+    "workAfter": "Hết giờ thì các thay đổi này mất.",
+    "keep": "Tiếp tục làm việc",
+    "signOut": "Đăng xuất ngay",
+    "minutes": "{{count}} phút",
+    "hours": "{{count}} giờ",
+    "hoursMinutes": "{{hours}} giờ {{minutes}} phút"
+  },
+  "support": "Cần hỗ trợ? Liên hệ bộ phận IT",
+  "codes": {
+    "EXH_ERR_001": "Hệ thống đang gặp sự cố. Vui lòng thử lại sau.",
+    "UNKNOWN": "Đã có lỗi xảy ra.",
+    "AUTH_REFRESH_INVALID": "Phiên đăng nhập đã hết hạn.",
+    "RATE_LIMITED": "Thao tác quá nhanh, vui lòng thử lại sau.",
+    "MAINTENANCE": "Hệ thống đang bảo trì.",
+    "NETWORK": "Không kết nối được máy chủ."
+  }
+}

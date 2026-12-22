@@ -1,0 +1,92 @@
+# Sample reverse proxy for the single-origin deployment: static SPA + API under the same host,
+# so the SameSite=Strict refresh cookie (Path=/auth) keeps working.
+# The scheme the browser used: taken from a TLS proxy in front when there is one.
+map $http_x_forwarded_proto $client_scheme {
+  default $http_x_forwarded_proto;
+  "" $scheme;
+}
+
+# The token of a partner link (/c/<token>) is a credential: keep it out of the access log.
+map $request_uri $log_uri {
+  default $request_uri;
+  ~^/c/ /c/***;
+}
+log_format masked '$remote_addr - $remote_user [$time_local] "$request_method $log_uri $server_protocol" '
+                  '$status $body_bytes_sent "$http_user_agent"';
+
+server {
+  access_log /var/log/nginx/access.log masked;
+  listen 80;
+  server_name _;
+  root /usr/share/nginx/html;
+  index index.html;
+
+  # Security headers. The CSP allows the Google Fonts stylesheet/files that index.css imports; 'unsafe-inline' for styles is
+  # needed by Radix UI (scroll lock injects a <style> tag). Scripts stay limited to this origin.
+  add_header X-Content-Type-Options "nosniff" always;
+  add_header X-Frame-Options "DENY" always;
+  add_header Referrer-Policy "no-referrer" always;
+  add_header Permissions-Policy "camera=(), microphone=(), geolocation=()" always;
+  add_header Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'" always;
+  # Terminate TLS in front of this container (or add a 443 server block) and enable HSTS there:
+  # add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
+
+  # Behind a TLS proxy the connection comes from that proxy. Addresses in TRUSTED_PROXY are believed about the real client
+  # (X-Forwarded-For), which the API uses for rate limiting and the audit log. Never set it to a range clients connect from.
+  set_real_ip_from ${TRUSTED_PROXY};
+  real_ip_header X-Forwarded-For;
+  real_ip_recursive on;
+
+  # The upstream is resolved per request (not at start-up), so the web container can start before the API exists.
+  resolver ${DNS_RESOLVER} valid=10s;
+
+  location ~ ^/(api|auth|me|system|files)(/|$) {
+    set $api_upstream ${API_UPSTREAM};
+    proxy_pass $api_upstream;
+    # Credential forms carry files (several of a few MB each, base64 encoded).
+    client_max_body_size 80m;
+    proxy_set_header Host $host;
+    proxy_set_header X-Forwarded-For $remote_addr;
+    proxy_set_header X-Forwarded-Proto $client_scheme;
+    proxy_read_timeout 60s;
+  }
+
+  # Realtime updates (SignalR) need the WebSocket upgrade and a long read timeout.
+  location /hubs/ {
+    set $api_upstream ${API_UPSTREAM};
+    proxy_pass $api_upstream;
+    proxy_http_version 1.1;
+    proxy_set_header Upgrade $http_upgrade;
+    proxy_set_header Connection "upgrade";
+    proxy_set_header Host $host;
+    proxy_set_header X-Forwarded-For $remote_addr;
+    proxy_set_header X-Forwarded-Proto $client_scheme;
+    proxy_read_timeout 1h;
+  }
+
+  # Hashed build assets can be cached forever; index.html must always be revalidated.
+  location /assets/ {
+    add_header Cache-Control "public, max-age=31536000, immutable";
+    add_header X-Content-Type-Options "nosniff" always;
+  }
+
+  # Partner pages: never cached, never indexed. A rewrite (not try_files) so these headers are the ones sent.
+  location /c/ {
+    rewrite ^ /index.html break;
+    add_header Cache-Control "no-store";
+    add_header X-Robots-Tag "noindex, nofollow" always;
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header X-Frame-Options "DENY" always;
+    add_header Referrer-Policy "no-referrer" always;
+    add_header Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'" always;
+  }
+
+  location / {
+    try_files $uri /index.html;
+    add_header Cache-Control "no-cache";
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header X-Frame-Options "DENY" always;
+    add_header Referrer-Policy "no-referrer" always;
+    add_header Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'" always;
+  }
+}
